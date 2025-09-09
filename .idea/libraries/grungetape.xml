@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="grungetape">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/grungetape/grungetape.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

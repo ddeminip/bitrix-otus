@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="lulu">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/lulu/lulu.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

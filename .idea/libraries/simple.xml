@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="simple">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/simple/simple.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

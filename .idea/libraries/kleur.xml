@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="kleur">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/modules/fileman/install/components/bitrix/player/mediaplayer/skins/kleur/kleur.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

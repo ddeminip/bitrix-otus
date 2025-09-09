@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="smiles_default">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/modules/main/install/smiles/smiles_default.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

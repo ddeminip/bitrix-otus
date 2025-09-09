@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="schoon">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/schoon/schoon.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

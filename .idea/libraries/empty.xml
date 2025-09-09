@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="empty">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/modules/disk/install/images/disk/empty.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

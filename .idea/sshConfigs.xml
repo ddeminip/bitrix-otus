@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig host="62.113.100.181" id="c719802e-ce08-4af9-98f2-865ac43bac92" keyPath="D:\mykey\ssh\demindv" port="22" customName="Битрикс Сервер" nameFormat="CUSTOM" username="root" useOpenSSHConfig="true">
+        <option name="customName" value="Битрикс Сервер" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>

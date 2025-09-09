@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/agent_contract" />
+      <excludeFolder url="file://$MODULE_DIR$/ai" />
+      <excludeFolder url="file://$MODULE_DIR$/apconnect" />
+      <excludeFolder url="file://$MODULE_DIR$/app" />
+      <excludeFolder url="file://$MODULE_DIR$/auth" />
+      <excludeFolder url="file://$MODULE_DIR$/automation" />
+      <excludeFolder url="file://$MODULE_DIR$/bi" />
+      <excludeFolder url="file://$MODULE_DIR$/biconnector" />
+      <excludeFolder url="file://$MODULE_DIR$/bitrix" />
+      <excludeFolder url="file://$MODULE_DIR$/bizproc" />
+      <excludeFolder url="file://$MODULE_DIR$/booking" />
+      <excludeFolder url="file://$MODULE_DIR$/calendar" />
+      <excludeFolder url="file://$MODULE_DIR$/call" />
+      <excludeFolder url="file://$MODULE_DIR$/collaboration" />
+      <excludeFolder url="file://$MODULE_DIR$/company" />
+      <excludeFolder url="file://$MODULE_DIR$/conference" />
+      <excludeFolder url="file://$MODULE_DIR$/configs" />
+      <excludeFolder url="file://$MODULE_DIR$/crm" />
+      <excludeFolder url="file://$MODULE_DIR$/departments" />
+      <excludeFolder url="file://$MODULE_DIR$/desktop_app" />
+      <excludeFolder url="file://$MODULE_DIR$/desktop_menu" />
+      <excludeFolder url="file://$MODULE_DIR$/devops" />
+      <excludeFolder url="file://$MODULE_DIR$/docs" />
+      <excludeFolder url="file://$MODULE_DIR$/einvoice" />
+      <excludeFolder url="file://$MODULE_DIR$/extranet" />
+      <excludeFolder url="file://$MODULE_DIR$/hr" />
+      <excludeFolder url="file://$MODULE_DIR$/images" />
+      <excludeFolder url="file://$MODULE_DIR$/include" />
+      <excludeFolder url="file://$MODULE_DIR$/kb" />
+      <excludeFolder url="file://$MODULE_DIR$/knowledge" />
+      <excludeFolder url="file://$MODULE_DIR$/mail" />
+      <excludeFolder url="file://$MODULE_DIR$/market" />
+      <excludeFolder url="file://$MODULE_DIR$/marketing" />
+      <excludeFolder url="file://$MODULE_DIR$/marketplace" />
+      <excludeFolder url="file://$MODULE_DIR$/mobile" />
+      <excludeFolder url="file://$MODULE_DIR$/oauth" />
+      <excludeFolder url="file://$MODULE_DIR$/onec" />
+      <excludeFolder url="file://$MODULE_DIR$/online" />
+      <excludeFolder url="file://$MODULE_DIR$/page" />
+      <excludeFolder url="file://$MODULE_DIR$/pub" />
+      <excludeFolder url="file://$MODULE_DIR$/report" />
+      <excludeFolder url="file://$MODULE_DIR$/rpa" />
+      <excludeFolder url="file://$MODULE_DIR$/saleshub" />
+      <excludeFolder url="file://$MODULE_DIR$/search" />
+      <excludeFolder url="file://$MODULE_DIR$/services" />
+      <excludeFolder url="file://$MODULE_DIR$/shop" />
+      <excludeFolder url="file://$MODULE_DIR$/sign" />
+      <excludeFolder url="file://$MODULE_DIR$/sitemap" />
+      <excludeFolder url="file://$MODULE_DIR$/sites" />
+      <excludeFolder url="file://$MODULE_DIR$/spaces" />
+      <excludeFolder url="file://$MODULE_DIR$/stream" />
+      <excludeFolder url="file://$MODULE_DIR$/tasks" />
+      <excludeFolder url="file://$MODULE_DIR$/telephony" />
+      <excludeFolder url="file://$MODULE_DIR$/terminal" />
+      <excludeFolder url="file://$MODULE_DIR$/timeman" />
+      <excludeFolder url="file://$MODULE_DIR$/upload" />
+      <excludeFolder url="file://$MODULE_DIR$/vibe" />
+      <excludeFolder url="file://$MODULE_DIR$/vote-result" />
+      <excludeFolder url="file://$MODULE_DIR$/workgroups" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

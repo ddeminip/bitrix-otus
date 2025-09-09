@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="nacht2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/nacht/nacht.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mp3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/modules/sale/install/sample/mp3.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

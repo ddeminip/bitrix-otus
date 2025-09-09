@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="bluemetal">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/bluemetal/bluemetal.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

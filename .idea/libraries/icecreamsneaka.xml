@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="icecreamsneaka">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/icecreamsneaka/icecreamsneaka.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

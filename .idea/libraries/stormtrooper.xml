@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="stormtrooper">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/components/bitrix/player/mediaplayer/skins/stormtrooper/stormtrooper.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

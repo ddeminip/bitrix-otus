@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="83285d4f-3436-49ee-a911-4ea2ca01cb0a" name="Битрикс Сервер">
+        <fileTransfer accessType="SFTP" host="62.113.100.181" port="22" sshConfigId="c719802e-ce08-4af9-98f2-865ac43bac92" sshConfig="Битрикс Сервер" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

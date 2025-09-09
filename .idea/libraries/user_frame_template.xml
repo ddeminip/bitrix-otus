@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="user_frame_template">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bitrix/modules/ui/install/js/ui/avatar-editor/dist/user_frame_template.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
